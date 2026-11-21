@@ -1,0 +1,15 @@
+{
+  "random_seed": 20261120,
+  "error_value": "aqua_filtered",
+  "error_column": "VirusTotal-Quark-K5|TinyFTTransformer|random|rate0.05|seed4371",
+  "available_fp": 165,
+  "available_fn": 928,
+  "sampled_fp": 10,
+  "sampled_fn": 10,
+  "confidence_rule": "predicted-class probability >= 0.75",
+  "category_table": {
+    "confident_wrong_prediction": 13,
+    "near_threshold_wrong_prediction": 7
+  },
+  "note": "FP/FN selected uniformly at random before assigning confidence categories"
+}

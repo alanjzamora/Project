@@ -1,0 +1,22 @@
+{
+  "dataset": "VirusTotal-Quark-K5",
+  "noise_rate": 0.05,
+  "seed": 4371,
+  "repeat": 1,
+  "mechanism": "random",
+  "folds": 5,
+  "source_fingerprint": "363193a5c4ab4f827c6d9e1bd464575bb4e77bcacffb726d035b8d8aeb0cebd4",
+  "train_rows": 26812,
+  "injected_flips": 1341,
+  "quotas_by_original_class": [
+    675,
+    666
+  ],
+  "boundary_pool_multiplier": 2.0,
+  "subgroup_feature_index": 31,
+  "subgroup_feature_name": "max_downloads_log",
+  "subgroup_threshold": 8.517192840576172,
+  "subgroup_size": 9213,
+  "subgroup_max_class_flip_fraction": 0.5,
+  "injection_definition": "feature-selected subgroup and clean OOF hard-example pool; synthetic, not natural errors"
+}

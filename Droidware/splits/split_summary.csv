@@ -1,0 +1,4 @@
+dataset,split,rows,percentage,benign,malware,malware_percentage
+Droidware,train,185797,70.0,98506,87291,46.98
+Droidware,validation,39813,15.0,21108,18705,46.98
+Droidware,test,39813,15.0,21108,18705,46.98

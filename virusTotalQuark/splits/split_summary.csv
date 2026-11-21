@@ -1,0 +1,4 @@
+dataset,split,rows,percentage,benign,malware,malware_percentage
+VirusTotal-Quark-K5,train,26812,70.0,13494,13318,49.67
+VirusTotal-Quark-K5,validation,5745,15.0,2890,2855,49.7
+VirusTotal-Quark-K5,test,5745,15.0,2891,2854,49.68

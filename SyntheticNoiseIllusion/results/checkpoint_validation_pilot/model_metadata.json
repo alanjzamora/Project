@@ -1,0 +1,128 @@
+[
+  {
+    "model": "LogisticRegression",
+    "method": "uncleaned",
+    "seed": 4371,
+    "column": "VirusTotal-Quark-K5|LogisticRegression|random|rate0.05|seed4371",
+    "threshold": 0.7048705141947348,
+    "val_fpr": 0.04982698961937716,
+    "val_recall": 0.5936952714535902,
+    "test_auroc": 0.9009633356983239,
+    "test_ap": 0.9060141781712089,
+    "train_rows": 26812,
+    "model_details": {
+      "seconds": 0.08,
+      "n_iter": 30
+    },
+    "phase1": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "phase2": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase2\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+    "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c"
+  },
+  {
+    "model": "LogisticRegression",
+    "method": "aqua_filtered",
+    "seed": 4371,
+    "column": "VirusTotal-Quark-K5|LogisticRegression|random|rate0.05|seed4371",
+    "threshold": 0.9814963869040199,
+    "val_fpr": 0.04982698961937716,
+    "val_recall": 0.5887915936952715,
+    "test_auroc": 0.9022536169932205,
+    "test_ap": 0.9065935304289398,
+    "train_rows": 23245,
+    "model_details": {
+      "seconds": 0.06,
+      "n_iter": 40
+    },
+    "phase1": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "phase2": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase2\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+    "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c"
+  },
+  {
+    "model": "LogisticRegression",
+    "method": "random_removed",
+    "seed": 4371,
+    "column": "VirusTotal-Quark-K5|LogisticRegression|random|rate0.05|seed4371",
+    "threshold": 0.6890700572903332,
+    "val_fpr": 0.04982698961937716,
+    "val_recall": 0.5975481611208406,
+    "test_auroc": 0.9008178972656848,
+    "test_ap": 0.9059987393431217,
+    "train_rows": 23245,
+    "model_details": {
+      "seconds": 0.05,
+      "n_iter": 32
+    },
+    "phase1": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "phase2": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase2\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+    "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c"
+  },
+  {
+    "model": "TinyFTTransformer",
+    "method": "uncleaned",
+    "seed": 4371,
+    "column": "VirusTotal-Quark-K5|TinyFTTransformer|random|rate0.05|seed4371",
+    "threshold": 0.7761489748954773,
+    "val_fpr": 0.04948096885813149,
+    "val_recall": 0.7884413309982486,
+    "test_auroc": 0.9468548575345712,
+    "test_ap": 0.9504512083457385,
+    "train_rows": 26812,
+    "model_details": {
+      "best_epoch": 20,
+      "validation_auroc": 0.9536137656875876,
+      "seconds": 73.68,
+      "trained_epochs": 20
+    },
+    "phase1": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "phase2": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase2\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+    "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c"
+  },
+  {
+    "model": "TinyFTTransformer",
+    "method": "aqua_filtered",
+    "seed": 4371,
+    "column": "VirusTotal-Quark-K5|TinyFTTransformer|random|rate0.05|seed4371",
+    "threshold": 0.9362981915473938,
+    "val_fpr": 0.04982698961937716,
+    "val_recall": 0.6725043782837128,
+    "test_auroc": 0.9159602802792516,
+    "test_ap": 0.9236423762519947,
+    "train_rows": 23245,
+    "model_details": {
+      "best_epoch": 3,
+      "validation_auroc": 0.916870723977239,
+      "seconds": 23.26,
+      "trained_epochs": 7
+    },
+    "phase1": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "phase2": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase2\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+    "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c"
+  },
+  {
+    "model": "TinyFTTransformer",
+    "method": "random_removed",
+    "seed": 4371,
+    "column": "VirusTotal-Quark-K5|TinyFTTransformer|random|rate0.05|seed4371",
+    "threshold": 0.6759088635444641,
+    "val_fpr": 0.04948096885813149,
+    "val_recall": 0.7852889667250438,
+    "test_auroc": 0.9460544613602808,
+    "test_ap": 0.9492539084525322,
+    "train_rows": 23245,
+    "model_details": {
+      "best_epoch": 19,
+      "validation_auroc": 0.9511490192038492,
+      "seconds": 64.41,
+      "trained_epochs": 20
+    },
+    "phase1": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "phase2": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase2\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+    "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+    "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "dataset": "VirusTotal-Quark-K5",
+  "noise_rate": 0.05,
+  "repeat": 1,
+  "seed": 4371,
+  "mechanism": "random",
+  "source_fingerprint": "363193a5c4ab4f827c6d9e1bd464575bb4e77bcacffb726d035b8d8aeb0cebd4",
+  "noisy_y_sha256": "8d037ac930b7d4b6f8cafa97ac339cd7d577f940bc3f3b5f91d0bcdd589aea90",
+  "row_ids_sha256": "2a872c094f879f3edfbbbc788514f04002419aa3cec07b796cd8b898e7103910",
+  "lr_C": 1.0,
+  "lr_max_iter": 1000,
+  "random_control_seed": 4371033,
+  "framework": "autonlab/AQuA",
+  "integration": "Official AQuA Aqdata + CleanLab components in a custom driver; not the native benchmark runner",
+  "aqua_component_file": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\AQuA\\aqua\\models\\cleaning_modules\\cleanlab\\cleanlab.py",
+  "phase1_assignment": "C:\\Users\\alan\\Desktop\\School\\Security Analytics\\Project\\SyntheticNoiseIllusion\\results\\phase1\\VirusTotal-Quark-K5\\rate0.050\\repeat1_random.npz",
+  "aqua_mask_sha256": "db1d1e429f03bb8b5f58a02dda04606db11d1511885fc8cd76500178919bc325",
+  "random_mask_sha256": "c832c740c712a0bb51113cd75bc04d5dec3cf794f96c4b295c76d163a6e3c36c",
+  "removed_by_observed_class": {
+    "0": 1521,
+    "1": 2046
+  },
+  "detection": {
+    "flagged": 3567,
+    "injected": 1341,
+    "true_positive_flips": 971,
+    "false_positive_flags": 2596,
+    "missed_flips": 370,
+    "precision": 0.27221754976170454,
+    "recall": 0.7240865026099925,
+    "f1": 0.39568052159739203
+  },
+  "cleaning_seconds": 1.814,
+  "control_definition": "Remove same count per corrupted/observed label, uniformly without replacement; deterministic saved mask",
+  "training_stage": "not_run"
+}
