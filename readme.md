@@ -134,6 +134,9 @@ SyntheticNoiseIllusion/results/phase3_xgboost/
 
 The per-run model_summary.csv files contain the dataset, corruption mechanism, seed, training treatment, classifier, test AUROC, and additional evaluation metadata.
 
+
+
+
 Consolidated Evaluation Files
 
 The complete evaluation uses the following files:
@@ -147,6 +150,24 @@ errors.csv: sampled classification errors
 checker_output.txt: full output from the course verification checker
 
 
+Git Large File Storage (Git LFS)
+The final scores.csv file is stored using Git LFS due to its size. Git LFS must be
+ installed to retrieve the complete prediction file when cloning the repository.
+
+From the project root, run:
+git lfs install
+git lfs pull
+The complete prediction file is located at 
+final_submission/scores.csv. The file contains the held-out prediction scores for all 243 experimental runs.
+
+
+The final prediction scores are consolidated from the saved Phase-3 prediction artifacts using build_final_scores.py. This script combines the existing Logistic Regression, Tiny FT-Transformer, and XGBoost predictions without retraining the classifiers.
+
+From the project root directory, run:
+
+python build_final_scores.py --project-root . --split combined_split.csv --output final_submission
+
+The consolidated scores.csv contains the held-out predictions used to evaluate the complete 243-run experiment.
 
 
 Verify Final Results
