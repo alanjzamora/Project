@@ -2,6 +2,8 @@ This project examines whether AQuA-based label filtering improves malware detect
 
 We test three corruption methods: random label flips, boundary-focused flips targeting difficult observations, and subgroup-concentrated flips. We compare uncleaned training, AQuA-filtered training, and class-matched random removal using Logistic Regression and a small FT-Transformer. AUROC is the primary evaluation metric.
 
+
+
 Repository Structure
 
 Directory / File
@@ -25,6 +27,16 @@ SyntheticNoiseIllusion/sni_phase3_train.py : Classifier training and evaluation
 SyntheticNoiseIllusion/sni_validation_threshold_pilot.py :Checkpoint prediction generation
 
 SyntheticNoiseIllusion/sni_leakage_audit.py : Cross-partition leakage audit
+
+SyntheticNoiseIllusion/sni_phase3_train.py: Logistic Regression and Tiny FT-Transformer training
+
+SyntheticNoiseIllusion/sni_phase3_xgboost.py: XGBoost training and evaluation
+
+SyntheticNoiseIllusion/results/phase3: Logisitc Regression and FT-Transformer outputs
+
+SyntheticNoiseIllusion/results/phase3_xgboost/ : XGBoost outputs
+
+
 
 Datasets and Copyright
 
@@ -82,7 +94,93 @@ AQuA source code is not included in this repository.
 
 
 
+
+
+
+
+
+Final Results and Reproducibility
+
+
+The final evaluation uses:
+
+Datasets: Droidware, EMBER2024 PDF subset, VirusTotal-Quark-K5
+
+Synthetic corruption rate: 5% of training labels
+
+Corruption mechanisms: random, boundary, subgroup
+
+Seeds: 4371, 4372, 4373
+
+Training treatments: uncleaned, aqua_filtered, random_removed
+
+Downstream classifiers: Logistic Regression, XGBoost, Tiny FT-Transformer
+
+Primary metric: test AUROC
+
+Secondary metrics: average precision and label-noise detection F1
+
+
+
+  Saved Experiment Outputs
+
+Logistic Regression and Tiny FT-Transformer results are stored under:
+
+SyntheticNoiseIllusion/results/phase3/
+
+XGBoost results are stored under:
+
+SyntheticNoiseIllusion/results/phase3_xgboost/
+
+The per-run model_summary.csv files contain the dataset, corruption mechanism, seed, training treatment, classifier, test AUROC, and additional evaluation metadata.
+
+Consolidated Evaluation Files
+
+The complete evaluation uses the following files:
+
+split.csv: frozen dataset partitions and original labels
+
+scores.csv: held-out test predictions for the model comparisons
+
+errors.csv: sampled classification errors
+
+checker_output.txt: full output from the course verification checker
+
+
+
+
+Verify Final Results
+
+From the project root directory, run:
+
+python General\check_final_checkpoint.py `
+  --split final_submission\split.csv `
+  --scores final_submission\scores.csv `
+  --errors final_submission\errors.csv `
+  --metric auroc `
+  --reference uncleaned `
+  --direction higher `
+  > final_submission\checker_output.txt
+
+This command uses uncleaned training as the reference and test AUROC as the primary metric, with higher AUROC indicating better performance.
+
+The checker completed the full 243-run evaluation.
+
+
+
+
+
+
+
+
+
+
+
+
+
 Final Checkpoint
+
+The final checkpoint was an earlier single-seed VirusTotal experiment and is preserved separately from the completed 243-run evaluation. The final experiment uses three seeds, three datasets, three corruption mechanisms, three classifiers, and three training treatments.
 
 The checkpoint results and supporting files are located in:
 
@@ -119,7 +217,9 @@ Phase 1 — Noise Injection: Introduces random, boundary-focused, and subgroup-c
 
 Phase 2 — AQuA Cleaning: Identifies suspected label errors using AQuA and saves filtering masks. Random-removal controls are generated to match AQuA's removal counts by observed class.
 
-Phase 3 — Classifier Training: Trains Logistic Regression and FT-Transformer under the three training treatments and evaluates performance on the frozen test partitions.
+Phase 3 — Classifier Training: Trains Logistic Regression, XGBoost and FT-Transformer under the three training treatments and evaluates performance on the frozen test partitions.
+
+
 
 To run the pipeline for VirusTotal-Quark-K5, execute the following commands from Project/AQuA:
 
